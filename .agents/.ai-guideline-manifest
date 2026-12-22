@@ -1,0 +1,7 @@
+# ai-guideline installer manifest v2
+# workspace .: javascript-typescript
+general.md 1a4c3376f5d7b8458d7df82ae634a542b8a70cb8e9b3a57fd38f4c8a26519789
+preferences.md c4aa6b895e392d27d98a5e3a88e4a13140c42db043074cffd3fa5fe6fd26497f
+harness.md 5f003edf4a8a16632150346fbe3bb8a5d60e2092f9a26e10d9e6175bd3ba6d26
+guidelines/javascript-typescript.md 7bc524e1145ac3b1396c3af54cfa593ec8296c8015438e03b06a2776eef70bc8
+guidelines/haikel-javascript-typescript.md e19fd9ea18737ee009441a00da120b654d23633088044327be698f1b3bfcf9a4
