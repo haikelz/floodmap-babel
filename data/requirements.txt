@@ -1,0 +1,8 @@
+numpy
+pillow
+tifffile
+imagecodecs
+zarr
+scipy
+shapely
+openpyxl
