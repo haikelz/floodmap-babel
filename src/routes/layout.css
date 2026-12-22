@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Keep map controls clear of the search bar on phones. */
+.maplibregl-ctrl-top-right {
+  margin-top: 64px;
+}
+@media (min-width: 768px) {
+  .maplibregl-ctrl-top-right {
+    margin-top: 0;
+  }
+}
