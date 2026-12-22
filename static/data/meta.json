@@ -1,0 +1,158 @@
+{
+ "built": "2026-12-22",
+ "overlays": {
+  "hazard-bangka": [
+   105.07999999999998,
+   -3.1600650799553742,
+   107.49999999999999,
+   -1.4699349200446257
+  ],
+  "kolong-bangka": [
+   105.08,
+   -3.16,
+   107.5,
+   -1.47
+  ],
+  "hazard-belitung": [
+   107.08000000000001,
+   -3.8300247279920905,
+   108.90000000000002,
+   -2.4699752720079107
+  ],
+  "kolong-belitung": [
+   107.08,
+   -3.83,
+   108.89999999999999,
+   -2.47
+  ],
+  "lowland-bangka": [
+   105.07999999999998,
+   -3.1600650799553742,
+   107.49999999999999,
+   -1.4699349200446257
+  ],
+  "lowland-belitung": [
+   107.08000000000001,
+   -3.8300247279920905,
+   108.90000000000002,
+   -2.4699752720079107
+  ]
+ },
+ "robThresholdM": 4,
+ "kabupaten": {
+  "19.01": {
+   "name": "Bangka",
+   "records": "Catatan per desa hanya untuk sebagian kejadian, terutama dari DIBI sejak 2021 dan berita."
+  },
+  "19.02": {
+   "name": "Belitung",
+   "records": "Catatan per desa dan RT untuk 2020–2022 dari Satu Data Belitung. Tahun 2023 belum ada datanya."
+  },
+  "19.03": {
+   "name": "Bangka Selatan",
+   "records": "Catatan paling sedikit. Kabupaten ini belum punya BPBD; DPRD baru menyetujui pembentukannya pada Desember 2026."
+  },
+  "19.04": {
+   "name": "Bangka Tengah",
+   "records": "Catatan per desa per tahun dari Sikok Data BPBD, 2016–2024, ditambah berita."
+  },
+  "19.05": {
+   "name": "Bangka Barat",
+   "records": "Catatan per desa dari DIBI sejak 2021, berita, dan daftar rawan BPBD."
+  },
+  "19.06": {
+   "name": "Belitung Timur",
+   "records": "Data terbuka hanya berupa jumlah per tahun. Catatan per desa diambil dari DIBI, berita, dan Perda."
+  },
+  "19.71": {
+   "name": "Kota Pangkalpinang",
+   "records": "Catatan paling lengkap: BPBD Kota mencatat setiap kejadian dengan kelurahan dan titik lokasi sampai Desember 2024."
+  }
+ },
+ "sources": [
+  {
+   "id": "inarisk-hazard",
+   "title": "Indeks Bahaya Banjir InaRISK",
+   "publisher": "BNPB",
+   "url": "https://gis.bnpb.go.id/server/rest/services/inarisk/INDEKS_BAHAYA_BANJIR/ImageServer",
+   "detail": "Raster indeks 0–1, piksel 100 m. Kelas: rendah < 0,33, sedang 0,33–0,66, tinggi > 0,66. Hanya banjir dari hujan dan sungai; banjir rob tidak termasuk."
+  },
+  {
+   "id": "bnpb-boundaries",
+   "title": "Batas administrasi desa, kecamatan, kabupaten",
+   "publisher": "BNPB (InaRISK)",
+   "url": "https://gis.bnpb.go.id/server/rest/services/inarisk/batas_administrasi/MapServer",
+   "detail": "393 desa/kelurahan dengan kode Kemendagri dan BPS, disederhanakan sekitar 20 m."
+  },
+  {
+   "id": "dibi",
+   "title": "Data Informasi Bencana Indonesia (DIBI)",
+   "publisher": "BNPB",
+   "url": "https://gis.bnpb.go.id/api/v1/disasters?province=19",
+   "detail": "Kejadian yang tercatat sebagai bencana. Banyak banjir kecil tidak masuk. Lokasi desa berupa teks bebas."
+  },
+  {
+   "id": "bpbd-pangkalpinang",
+   "title": "Info Bencana BPBD Kota Pangkalpinang",
+   "publisher": "BPBD Kota Pangkalpinang",
+   "url": "https://bpbd.pangkalpinangkota.go.id/index.php/info-bencana",
+   "detail": "Satu halaman per kejadian dengan kelurahan, kronologi, dan titik lokasi. Data terakhir Desember 2024."
+  },
+  {
+   "id": "belitung-opendata",
+   "title": "Satu Data Kabupaten Belitung",
+   "publisher": "BPBD Kabupaten Belitung",
+   "url": "https://data.belitung.go.id/organization/badan-penanggulangan-bencana-daerah-kabupaten-belitung",
+   "detail": "Daftar kejadian 2020, 2021 (banjir saja), dan 2022 per desa dan RT. Lisensi CC-BY."
+  },
+  {
+   "id": "bateng-sikok",
+   "title": "Sikok Data Kabupaten Bangka Tengah",
+   "publisher": "BPBD Kabupaten Bangka Tengah",
+   "url": "https://sikokdata.bangkatengahkab.go.id",
+   "detail": "Jumlah kawasan rawan banjir per kecamatan per tahun, 2016–2024. Nama desa diambil dari kolom keterangan."
+  },
+  {
+   "id": "curated",
+   "title": "Berita dan laporan resmi yang dibaca satu per satu",
+   "publisher": "BNPB, BPBD, Bangka Pos, ANTARA, dan lainnya",
+   "url": "",
+   "detail": "Setiap kejadian mencantumkan tautan sumbernya sendiri."
+  },
+  {
+   "id": "rawan",
+   "title": "Daftar desa rawan banjir",
+   "publisher": "BPBD kabupaten, Perda, pemerintah kabupaten",
+   "url": "",
+   "detail": "Daftar yang disebut BPBD atau pemerintah daerah. Setiap baris mencantumkan sumbernya."
+  },
+  {
+   "id": "bmkg-rob",
+   "title": "Peringatan Dini Banjir Pesisir (Rob)",
+   "publisher": "BMKG",
+   "url": "https://maritim.bmkg.go.id/cuaca/peringatan/banjir",
+   "detail": "Kecamatan yang diperingatkan BMKG berpotensi rob, per tanggal."
+  },
+  {
+   "id": "copernicus-dem",
+   "title": "Copernicus DEM GLO-90",
+   "publisher": "European Space Agency",
+   "url": "https://registry.opendata.aws/copernicus-dem/",
+   "detail": "Model ketinggian permukaan 90 m. Mengukur puncak pohon dan atap, jadi daerah bangunan dan hutan tampak lebih tinggi dari tanahnya."
+  },
+  {
+   "id": "jrc-gsw",
+   "title": "JRC Global Surface Water",
+   "publisher": "European Commission JRC",
+   "url": "https://global-surface-water.appspot.com/",
+   "detail": "Seberapa sering setiap piksel 30 m tergenang air, 1984–2021, dari citra Landsat."
+  },
+  {
+   "id": "krb-prov",
+   "title": "Dokumen Kajian Risiko Bencana Provinsi Kep. Bangka Belitung 2022–2026",
+   "publisher": "BNPB",
+   "url": "https://inarisk.bnpb.go.id/pdf/Kepulauan%20Bangka%20Belitung/Dokumen%20KRB%20Prov.%20Kepulauan%20Bangka%20Belitung_final%20draft.pdf",
+   "detail": "Dipakai untuk memeriksa luas bahaya banjir per kabupaten."
+  }
+ ]
+}
